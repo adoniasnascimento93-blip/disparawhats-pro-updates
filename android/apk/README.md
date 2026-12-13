@@ -1,3 +1,3 @@
-# Teste temporário de atualização
+# APKs do canal oficial
 
-Canal separado do DisparaWHATS PRO para testar a atualização de 0.1.3 para 0.1.4. Não é a página oficial de download.
+Só coloque aqui APKs assinados e verificados do DisparaWHATS PRO. O arquivo deve ter o nome do seu SHA-256, seguido de `.apk`. Publique apenas versões aprovadas e coloque o APK no ar antes de atualizar `android/native.json`.
